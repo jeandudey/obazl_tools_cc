@@ -1,3 +1,4 @@
+load("@rules_cc//cc:cc_library.bzl", "cc_library")
 load("//config:BASE.bzl",
      "BASE_COPTS",
      "BASE_LINKOPTS")
